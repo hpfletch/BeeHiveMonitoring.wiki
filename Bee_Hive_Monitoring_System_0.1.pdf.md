@@ -1,1 +1,0 @@
-[Presentation ](https://github.com/hpfletch/BeeHiveMonitoring/blob/master/Bee%20Hive%20Monitoring%20System%200.1.pdf)
